@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Produk — Evevdigital</title>
+  <meta name="description" content="Katalog lengkap perangkat vape premium original: Device, Atomizer, Consumables, Accessories, Power. Khusus 21+." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="subpage">
+  <!-- Age Verification -->
+  <div class="age-gate" id="ageGate" aria-hidden="false">
+    <div class="age-box">
+      <div class="age-logo">Evev<span>digital</span></div>
+      <h2>Verifikasi Usia</h2>
+      <p>Produk di situs ini ditujukan untuk pengguna dewasa. Apakah Anda berusia <strong>21 tahun atau lebih?</strong></p>
+      <div class="age-actions">
+        <button class="btn btn-accent" id="ageYes">Ya, Saya Berusia 21+</button>
+        <button class="btn btn-ghost" id="ageNo">Tidak</button>
+      </div>
+      <small>Dengan masuk, Anda menyetujui ketentuan & menyatakan telah memenuhi batas usia legal.</small>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Evev<span>digital</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Katalog</a>
+        <a href="index.html#why">Keunggulan</a>
+        <a href="index.html#faq">FAQ</a>
+      </nav>
+      <a href="cart.html" class="cart-link" aria-label="Keranjang"><i class="fa-solid fa-cart-shopping"></i><span class="cart-count">0</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-head">
+        <span class="eyebrow">Katalog Produk</span>
+        <h1>Semua Produk Premium</h1>
+        <p>Filter berdasarkan kategori. Seluruh produk 100% original & bergaransi resmi.</p>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filters" id="filters"></div>
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" id="searchInput" placeholder="Cari produk atau brand..." />
+        </div>
+      </div>
+
+      <div class="grid products-grid" id="catalogGrid"></div>
+      <p class="empty-msg" id="emptyMsg" hidden>Tidak ada produk yang cocok.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="disclaimer"><p><strong>PERINGATAN:</strong> Produk mengandung nikotin. Nikotin adalah zat adiktif. Khusus untuk usia 21 tahun ke atas.</p></div>
+    <div class="footer-bottom"><p>&copy; 2026 Evevdigital. Hak cipta dilindungi.</p></div>
+  </footer>
+
+  <a href="https://wa.me/6281234567890" class="wa-float" target="_blank" rel="noopener" aria-label="Chat WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+  <div class="toast" id="toast"></div>
+
+  <!-- ==================== WATERMARK ==================== -->
+  <a href="https://github.com/evevdigital-arch" target="_blank" class="evev-watermark" aria-label="Designed by evevdigital">
+    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+    evevdigital
+  </a>
+
+  <script src="data.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
